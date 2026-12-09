@@ -25,7 +25,7 @@ export default {
       const chat = api.container.lookup("service:chat");
       if (chat) {
         api.registerChatComposerButton?.({
-          translatedLabel: themePrefix("sticker.composer_title"),
+          label: themePrefix("sticker.composer_title"),
           id: "sticker_button",
           icon: settings.composer_icon,
           action: "showChatStickerModal",
